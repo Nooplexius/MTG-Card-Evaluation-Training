@@ -11,13 +11,13 @@
       "httpStatus": 200
     },
     "TRK": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "status": "ok",
       "httpStatus": 200
     }
   },
   "filters": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "status": "ok",
     "httpStatus": 200
   }
